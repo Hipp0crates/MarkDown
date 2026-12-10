@@ -1,1 +1,2 @@
-vless://89ff2725-02d7-452e-a870-488fa16c8c55@212.22.82.197:20?security=reality&encryption=none&pbk=XP6_qMAsCHvhE7Pa_JN7B59J9qrmCTATctrBWFP1nQQ&headerType=none&fp=edge&spx=%2F123ebc387d6b73f&type=tcp&sni=partners.nvbugs.nvidia.com&sid=0ba6#RELAY
+vless://89ff2725-02d7-452e-a870-488fa16c8c55@212.22.82.197:20?security=reality&encryption=none&pbk=XP6_qMAsCHvhE7Pa_JN7B59J9qrmCTATctrBWFP1nQQ&headerType=none&fp=edge&spx=%2F123ebc387d6b73f&type=tcp&sni=shield.nvidia.hk&sid=a9b2c6cb#RELAY20
+vless://89ff2725-02d7-452e-a870-488fa16c8c55@212.22.82.197:81?security=reality&encryption=none&pbk=q-Sn0M3p0jOL9ClTvqZGIjLtmoTOe0AcXD6j-_k_PV8&headerType=none&fp=edge&spx=%2F75c65deb4c5e54e&type=tcp&sni=g.co&sid=cbe41882fa33de#RELAY81
